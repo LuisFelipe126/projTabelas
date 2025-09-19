@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #fff;
+    text-align: center;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+thead th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+th.empresa {
+    background-color: #555;
+    color: #fff;
+}
+
+th.avancar {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+th.starter {
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.empresa-btn {
+    background-color: #fff;
+    border: 1px solid #555;
+    color: #555;
+}
+
+.avancar-btn {
+    background: #e74c3c;
+    color: #fff;
+}
+
+.starter-btn {
+    background-color: #fff;
+    border: 1px solid #2ecc71;
+    color: #2ecc71;
+}
